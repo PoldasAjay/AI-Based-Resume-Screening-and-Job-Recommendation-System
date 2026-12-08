@@ -1,0 +1,13 @@
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python seed_data.py
+streamlit run app.py
+
+python -m streamlit run app.py
+
+recruiter@demo.local
+Recruiter@123
+
+admin@demo.local
+Admin@123
